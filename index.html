@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IFEOMA — Pharmacist, data analyst and builder</title>
+<meta name="claude:search" content="A personal portfolio website for a licensed pharmacist who is also an aspiring data analyst, AI app builder and Web3 content writer. It has a portrait hero, an about section, project cards for four apps with live links, SQL data analysis case studies with charts, and contact links led by LinkedIn. Clean white, emerald and pale pink palette styled like a pharmacy label.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#eef6f1);--mute:light-dark(#4a5550,#a9bab1);--em:#00a86b;--emd:light-dark(#007a4e,#3fd69a);--pink:light-dark(#ffd6e0,#3a1f27);--pinkink:light-dark(#5c1f30,#ffd6e0);--card:light-dark(#f5f8f6,#0b2219);--line:light-dark(#dfe6e2,#1d3a2e);--blk:#0b0f0d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(34px,5vw,52px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 24px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid var(--blk);background:var(--blk);color:#fff;transition:transform .2s}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--em);outline-offset:3px}
+.li{width:20px;height:20px;flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+nav .logo{font-weight:900;font-size:24px;text-decoration:none;display:flex;align-items:center;gap:10px}
+nav .logo i{width:26px;height:26px;border-radius:7px;background:var(--em);display:grid;place-items:center}
+nav .logo i::before{content:"";width:12px;height:12px;background:linear-gradient(#fff,#fff) center/4px 12px no-repeat,linear-gradient(#fff,#fff) center/12px 4px no-repeat}
+nav ul{display:flex;align-items:center;gap:clamp(12px,2.6vw,28px);list-style:none;margin:0;padding:0;font-size:15px;font-weight:600}
+nav ul a{text-decoration:none;padding:10px 0;color:var(--mute)}
+nav ul a:hover{color:var(--ink)}
+nav ul a.in{background:#0a66c2;color:#fff;padding:9px 16px;border-radius:10px;display:flex;gap:8px;align-items:center}
+@media(max-width:820px){nav ul li.h{display:none}}
+</style>
+<nav><div class="wrap"><a class="logo" href="#top"><i></i>IFEOMA</a>
+<ul><li class="h"><a href="#about">About</a></li><li class="h"><a href="#apps">Apps</a></li><li class="h"><a href="#data">Data</a></li><li class="h"><a href="#contact">Contact</a></li>
+<li><a class="in" href="https://www.linkedin.com/in/margaret-mary-mbachu-0969851b8/"><svg class="li" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a></li></ul></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);min-height:calc(100svh - 66px)}
+.hero .l{background:var(--em);color:#fff;padding:clamp(40px,7vw,96px) clamp(16px,5vw,72px);display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.hero .l::after{content:"";position:absolute;right:-90px;bottom:-90px;width:300px;height:300px;opacity:.12;background:linear-gradient(#fff,#fff) center/100px 300px no-repeat,linear-gradient(#fff,#fff) center/300px 100px no-repeat}
+.hero .tag{display:inline-flex;align-self:flex-start;gap:8px;align-items:center;background:#fff;color:#00563a;font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px;margin-bottom:26px}
+.hero .tag b{width:8px;height:8px;border-radius:50%;background:var(--em)}
+.hero h1{font-size:clamp(64px,12vw,152px);font-weight:900;letter-spacing:-.03em;line-height:.9}
+.hero .full{font-size:clamp(18px,2vw,22px);font-weight:600;margin:14px 0 26px;opacity:.92}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;position:relative;z-index:1}
+.roles span{border:1.5px solid rgba(255,255,255,.55);padding:6px 14px;border-radius:999px;font-size:15px;font-weight:600}
+.hero .lede{font-size:clamp(17px,1.5vw,19px);max-width:34em;margin:0 0 32px;color:#e9fff5;position:relative;z-index:1}
+.cta{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+.btn.lk{background:#fff;border-color:#fff;color:#0a66c2}
+.btn.o{background:transparent;border-color:#fff;color:#fff}
+.hero .r{background:var(--pink);position:relative;overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.hero .r img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+.stamp{position:absolute;left:20px;bottom:20px;background:var(--bg);color:var(--ink);border-radius:14px;padding:12px 16px;font-size:14px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.18);display:flex;gap:12px;align-items:center;max-width:calc(100% - 40px)}
+.stamp i{width:36px;height:36px;border-radius:10px;background:var(--em);flex:none;display:grid;place-items:center}
+.stamp i::before{content:"";width:16px;height:16px;background:linear-gradient(#fff,#fff) center/5px 16px no-repeat,linear-gradient(#fff,#fff) center/16px 5px no-repeat}
+.stamp small{display:block;color:var(--mute);font-weight:500}
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0}.hero .r{order:-1;height:min(78vw,520px)}}
+</style>
+<header class="hero" id="top">
+<div class="l">
+<span class="tag"><b></b>Licensed pharmacist · open to collaborations</span>
+<h1>IFEOMA</h1>
+<p class="full">Margaret Mary Mbachu · @IFEOMA_OF_WEB3</p>
+<div class="roles"><span>Pharmacist</span><span>Aspiring data analyst</span><span>AI app builder</span><span>Web3 content writer</span></div>
+<p class="lede">I'm a pharmacist who builds. I turn real problems I see — at the dispensary counter, in my community's savings groups, in a child's maths homework — into apps, and I use SQL to turn messy data into decisions.</p>
+<div class="cta">
+<a class="btn lk" href="https://www.linkedin.com/in/margaret-mary-mbachu-0969851b8/"><svg class="li" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>Connect on LinkedIn</a>
+<a class="btn o" href="#apps">See my apps</a>
+</div>
+</div>
+<div class="r"><img src="img/ifeoma.jpg" alt="Portrait of Ifeoma (Margaret Mary Mbachu) in a black pinstripe blazer">
+<div class="stamp"><i></i><div>Permanently licensed pharmacist<small>Passed my licensing exam — <a href="https://lnkd.in/p/d9uNq7yj">read the post</a></small></div></div></div>
+</header>
+
+<style>
+.strip{background:var(--blk);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.strip div div{padding:26px 18px;border-left:1px solid #26302b}
+.strip div div:first-child{border-left:0}
+.strip b{display:block;font-size:clamp(30px,4vw,44px);font-weight:900;color:#5ee6ad;line-height:1}
+.strip span{font-size:15px;color:#c6d3cc}
+@media(max-width:700px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div div:nth-child(3){border-left:0}.strip div div{border-top:1px solid #26302b}}
+</style>
+<section class="strip"><div class="wrap">
+<div><b>4</b><span>apps built and live</span></div>
+<div><b>2</b><span>SQL analysis projects</span></div>
+<div><b>2</b><span>hackathon builds</span></div>
+<div><b>Rx</b><span>licensed pharmacist</span></div>
+</div></section>
+
+<style>
+#about{padding:clamp(64px,9vw,120px) 0}
+#about .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px)}
+#about .big{font-size:clamp(22px,2.4vw,28px);line-height:1.35;font-weight:600;margin:0 0 22px}
+#about p{margin:0 0 18px;max-width:40em;color:var(--mute)}
+#about p b{color:var(--ink)}
+@media(max-width:820px){#about .wrap{grid-template-columns:1fr}}
+</style>
+<section id="about"><div class="wrap">
+<h2>About me</h2>
+<div>
+<p class="big">Pharmacy taught me to be precise, careful and patient-first. I bring the same habits to code and data.</p>
+<p>I'm <b>Ifeoma</b> (Margaret Mary Mbachu), a <b>permanently licensed pharmacist</b>. Working close to patients and community pharmacies showed me how much goes wrong because of missing tools: drugs expiring unnoticed on shelves, stock-outs nobody saw coming, records kept on bin cards.</p>
+<p>That pushed me into building. I now design and ship apps with <b>AI-assisted development</b> — from ShelfSafe, an offline-first pharmacy stock tracker with on-device AI, to Ajo Stocks, which brings Nigerian savings circles on-chain. I'm also an <b>aspiring data analyst</b>, sharpening SQL and PostgreSQL on real business questions.</p>
+<p>On X as <b>@IFEOMA_OF_WEB3</b>, I work as a <b>Web3 content writer</b>, breaking down blockchain ideas for everyday readers and sharing what I learn as I build.</p>
+</div>
+</div></section>
+
+<style>
+#apps{background:var(--card);padding:clamp(64px,9vw,120px) 0;border-top:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:clamp(32px,5vw,52px)}
+.head p{margin:0;color:var(--mute);max-width:32em}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px)}
+.app{background:var(--bg);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.app .pic{aspect-ratio:16/10;overflow:hidden;background:var(--pink);position:relative}
+.app .pic img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
+.app:hover .pic img{transform:scale(1.03)}
+.app .pic .ic{position:absolute;left:16px;bottom:16px;width:58px;height:58px;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.app .b{padding:clamp(20px,2.6vw,30px);display:flex;flex-direction:column;flex:1}
+.app small{color:var(--emd);font-weight:700;font-size:14px;margin-bottom:8px}
+.app h3{font-size:clamp(26px,3vw,34px);margin-bottom:10px}
+.app p{margin:0 0 14px;color:var(--mute)}
+.app ul{margin:0 0 18px;padding-left:18px;color:var(--mute);font-size:16px}
+.app li{margin:3px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:auto 0 18px}
+.tags span{font-size:13px;font-weight:600;background:var(--pink);color:var(--pinkink);padding:4px 11px;border-radius:999px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;background:var(--em);color:#fff}
+.links a.o{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+@media(max-width:820px){.apps{grid-template-columns:1fr}}
+</style>
+<section id="apps"><div class="wrap">
+<div class="head"><h2>Apps I've built</h2><p>Each one starts from a real problem I've seen up close, in pharmacy, finance, learning or everyday life.</p></div>
+<div class="apps" id="applist"></div>
+</div></section>
+
+<style>
+#data{padding:clamp(64px,9vw,120px) 0;background:var(--pink);color:var(--pinkink)}
+#data .head p{color:var(--pinkink);opacity:.85}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,52px);align-items:center;background:var(--bg);color:var(--ink);border-radius:22px;padding:clamp(18px,3vw,36px);margin-bottom:clamp(16px,2.4vw,28px)}
+.case figure{margin:0;border-radius:14px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.case figure img{width:100%;display:block}
+.case small{color:var(--emd);font-weight:700;font-size:14px}
+.case h3{font-size:clamp(26px,3vw,36px);margin:8px 0 12px}
+.case p{color:var(--mute);margin:0 0 16px}
+.bars{display:grid;gap:10px;margin:0 0 20px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;border-radius:7px;background:var(--line);overflow:hidden}
+.bar i b{display:block;height:100%;background:var(--em);border-radius:7px}
+.bar strong{text-align:right}
+.case ul{margin:0 0 20px;padding-left:18px;color:var(--mute);font-size:16px}
+@media(max-width:820px){.case{grid-template-columns:1fr}}
+</style>
+<section id="data"><div class="wrap">
+<div class="head"><h2>Data analytics work</h2><p>SQL projects where I turn business and job-market questions into queries, findings and recommendations.</p></div>
+
+<article class="case">
+<figure><img src="img/sql-segmentation.jpg" alt="Chart of revenue by customer segment from the sales analysis project" loading="lazy"></figure>
+<div><small>Intermediate SQL · Sales analysis</small><h3>Customer value, cohorts and churn</h3>
+<p>An e-commerce analysis of who the most valuable customers are, how each yearly cohort performs, and who is at risk of churning.</p>
+<div class="bars">
+<div class="bar"><span>High value (25%)</span><i><b style="width:66%"></b></i><strong>66%</strong></div>
+<div class="bar"><span>Mid value (50%)</span><i><b style="width:32%"></b></i><strong>32%</strong></div>
+<div class="bar"><span>Low value (25%)</span><i><b style="width:2%"></b></i><strong>2%</strong></div>
+</div>
+<ul><li>A quarter of customers drive two-thirds of revenue ($135.4M)</li><li>Revenue per customer is falling for the 2022–2024 cohorts</li><li>Retention sits at 8–10% across cohorts — a systemic issue, so I recommend early-engagement and win-back campaigns</li></ul>
+<div class="links"><a href="https://github.com/MaggieMay2/Int_SQL_Project">View on GitHub</a></div></div>
+</article>
+
+<article class="case">
+<figure><img src="img/sql-job-skills.jpg" alt="Bar chart of the highest-paying data analyst roles" loading="lazy"></figure>
+<div><small>PostgreSQL · Job market analysis</small><h3>What pays in data analytics</h3>
+<p>Which data analyst roles pay the most, which skills they demand, and which skills give the best mix of demand and salary — answered with joins, CTEs and aggregations.</p>
+<ul><li>Top remote data analyst roles ranged from $184,000 to $650,000</li><li>SQL is both the most demanded skill and among the best paid, making it the most valuable to learn</li><li>Niche skills such as SVN and Solidity carry the highest average salaries</li></ul>
+<div class="links"><a href="https://github.com/MaggieMay2/SQL_PROJECT_DATA_JOB_ANALYTICS">View on GitHub</a></div></div>
+</article>
+</div></section>
+
+<style>
+#do{padding:clamp(64px,9vw,120px) 0}
+#do .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:40px}
+#do .c{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--bg)}
+#do .c:first-child{background:var(--em);color:#fff;border-color:var(--em)}
+#do .c:first-child p{color:#e3fff3}
+#do .c h3{font-size:24px;margin-bottom:10px}
+#do .c p{margin:0 0 14px;color:var(--mute);font-size:16px}
+#do .c span{display:inline-block;font-size:13px;font-weight:600;border:1px solid currentColor;opacity:.8;padding:3px 10px;border-radius:999px;margin:0 4px 6px 0}
+</style>
+<section id="do"><div class="wrap">
+<h2>What I bring</h2>
+<div class="grid" id="dolist"></div>
+</div></section>
+
+<style>
+#contact{background:var(--blk);color:#fff;padding:clamp(64px,9vw,120px) 0}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+#contact h2{font-size:clamp(40px,6vw,72px)}
+#contact h2 em{font-style:normal;color:#5ee6ad}
+#contact p{color:#c6d3cc;font-size:18px;max-width:28em}
+.soc{display:grid;gap:12px}
+.soc a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;padding:0 22px;border-radius:16px;background:#16201b;color:#fff;text-decoration:none;font-weight:700;transition:transform .2s;border:1px solid #26302b}
+.soc a span{color:#a9bab1;font-weight:500;font-size:14px;overflow-wrap:anywhere;text-align:right}
+.soc a.main{background:#0a66c2;border-color:#0a66c2;min-height:84px;font-size:20px}
+.soc a.main span{color:#dbeafe}
+.soc a:hover,.soc a:focus-visible{transform:translateX(4px)}
+footer{background:var(--blk);color:#7f8f87;font-size:14px;padding:22px 0;border-top:1px solid #26302b}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:820px){#contact .wrap{grid-template-columns:1fr}}
+</style>
+<section id="contact"><div class="wrap">
+<div><h2>Let's work <em>together</em>.</h2><p>Open to pharmacy, data analyst and product roles, hackathon teams and Web3 writing work. LinkedIn is the best place to reach me.</p></div>
+<div class="soc">
+<a class="main" href="https://www.linkedin.com/in/margaret-mary-mbachu-0969851b8/">LinkedIn <span>Margaret Mary Mbachu →</span></a>
+<a href="https://x.com/IFEOMA_OF_WEB3">X <span>@IFEOMA_OF_WEB3</span></a>
+<a href="https://github.com/MaggieMay2">GitHub <span>MaggieMay2</span></a>
+</div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Ifeoma · Margaret Mary Mbachu</span><span>Pharmacist · Data · AI · Web3</span></div></footer>
+
+<script>
+{
+const A=[
+{img:'img/shelfsafe.jpg',ic:'img/shelfsafe-icon.png',kind:'HealthTech · AI · #BuildHybridAI 2026 hackathon',name:'ShelfSafe',
+desc:'An expiry and stock tracker for community pharmacies in Nigeria — built from what I see in practice, where stock lives on bin cards and drugs expire unnoticed.',
+pts:['Photograph a drug pack and AI fills in product, batch and expiry (on-device Gemini Nano first)','FEFO issuing, colour-coded expiry stamps and reorder maths (AMC, safety stock, reorder level)','Supplier reminders with one-tap Call or WhatsApp','Installable and works offline'],
+tags:['Firebase AI Logic','Gemini Nano','PWA','Pharmacy'],
+links:[['Open the app','https://maggiemay2.github.io/shelfsafe/'],['Code','https://github.com/MaggieMay2/shelfsafe']]},
+{img:'img/ajo-stocks.jpg',kind:'Fintech · Web3 · Hackathon prototype',name:'Ajo Stocks',
+desc:'A rotating savings circle (Ajo, Esusu, Adashe) where each contribution buys a basket of tokenized stocks on Base instead of sitting in naira.',
+pts:['Group mode: the pot buys the basket for one member per turn','Personal mode: each contribution buys stocks for that member right away','The Ajo Basket — Apple, Microsoft, NVIDIA, Alphabet and Amazon, priced live from Base','Public and private groups, daily to monthly schedules'],
+tags:['Base','Tokenized stocks','Savings groups','Base44'],
+links:[['Open the app','https://ajo-stocks-fe4374ed.base44.app/']]},
+{img:'img/mesuur.jpg',kind:'EdTech · Game',name:'Mesuur',
+desc:'A bright maths adventure for primary school pupils. Children travel a path of 100 levels, answering chalkboard questions to unlock rewards.',
+pts:['100 levels covering Primary 1–6 maths','Addition, subtraction, multiplication, division and fractions','Money questions in naira for real-life practice','Multiple-choice answers with instant feedback'],
+tags:['Education','Game design','Primary maths'],
+links:[['More on GitHub','https://github.com/MaggieMay2']]},
+{img:'img/haunted-promises.jpg',kind:'Productivity · Built with Kiro',name:'Haunted Promises',
+desc:'A soft, moody accountability app where promises become moons — and broken ones drift into the mist.',
+pts:['Each pact is a moon that wanes as its deadline nears','Partners approve check-ins; missed days gather mist','A ledger tracks who owes what, and kept pacts become stars','Printable certificate for every kept promise'],
+tags:['Spec-driven AI dev','Kiro','JavaScript'],
+links:[['Open the app','https://maggiemay2.github.io/Haunted-Promises/'],['Code','https://github.com/MaggieMay2/Haunted-Promises']]}
+];
+const D=[
+{t:'Pharmacy',p:'Permanently licensed pharmacist with hands-on knowledge of dispensing, inventory and patient safety.',s:['Medication safety','Stock & expiry control','Patient care']},
+{t:'Data analysis',p:'Turning business questions into SQL and clear, actionable findings.',s:['SQL','PostgreSQL','CTEs & joins','VS Code','Git']},
+{t:'AI app building',p:'Shipping working products quickly with AI tools and spec-driven development.',s:['Firebase AI Logic','Kiro','Base44','HTML/CSS/JS']},
+{t:'Web3 writing',p:'Explaining blockchain, tokenization and on-chain finance in plain language.',s:['Content writing','Base','Tokenized assets']}
+];
+const e=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('applist').innerHTML=A.map(a=>`<article class="app"><div class="pic"><img src="${a.img}" alt="${e(a.name)} screenshot" loading="lazy">${a.ic?`<img class="ic" src="${a.ic}" alt="">`:''}</div><div class="b"><small>${e(a.kind)}</small><h3>${e(a.name)}</h3><p>${e(a.desc)}</p><ul>${a.pts.map(t=>`<li>${e(t)}</li>`).join('')}</ul><div class="tags">${a.tags.map(t=>`<span>${e(t)}</span>`).join('')}</div><div class="links">${a.links.map(([l,u],i)=>`<a class="${i?'o':''}" href="${u}">${e(l)}</a>`).join('')}</div></div></article>`).join('');
+document.getElementById('dolist').innerHTML=D.map(d=>`<div class="c"><h3>${e(d.t)}</h3><p>${e(d.p)}</p>${d.s.map(x=>`<span>${e(x)}</span>`).join('')}</div>`).join('');
+}
+</script>
+</body>
+</html>
